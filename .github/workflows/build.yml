@@ -1,3 +1,4 @@
+
 name: Build PARASITA 2.0
 
 on:
@@ -18,8 +19,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Instalar Gradle
+      - name: Instalar Gradle 8.1.1
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.1.1'
+
+      - name: Conferir versão
+        run: gradle --version
 
       - name: Compilar mod
         run: gradle build
