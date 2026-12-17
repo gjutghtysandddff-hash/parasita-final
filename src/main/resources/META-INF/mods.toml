@@ -1,0 +1,12 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="parasita"
+version="${file.jarVersion}"
+displayName="PARASITA"
+authors="PARASITA Project"
+description='''
+Uma presença desconhecida está despertando.
+'''
